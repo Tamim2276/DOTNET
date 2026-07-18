@@ -1,0 +1,30 @@
+# Build output
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio / VS Code user settings
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider / JetBrains
+.idea/
+*.sln.iml
+
+# Test and coverage results
+TestResults/
+coverage/
+coverage*.xml
+
+# NuGet packages and restore files
+*.nupkg
+*.snupkg
+project.lock.json
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
