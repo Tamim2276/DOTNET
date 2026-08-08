@@ -1,0 +1,15 @@
+/home/tamim/Desktop/DOTNET/SOLID/ISP/bin/Debug/net10.0/ISP
+/home/tamim/Desktop/DOTNET/SOLID/ISP/bin/Debug/net10.0/ISP.deps.json
+/home/tamim/Desktop/DOTNET/SOLID/ISP/bin/Debug/net10.0/ISP.runtimeconfig.json
+/home/tamim/Desktop/DOTNET/SOLID/ISP/bin/Debug/net10.0/ISP.dll
+/home/tamim/Desktop/DOTNET/SOLID/ISP/bin/Debug/net10.0/ISP.pdb
+/home/tamim/Desktop/DOTNET/SOLID/ISP/obj/Debug/net10.0/ISP.GeneratedMSBuildEditorConfig.editorconfig
+/home/tamim/Desktop/DOTNET/SOLID/ISP/obj/Debug/net10.0/ISP.AssemblyInfoInputs.cache
+/home/tamim/Desktop/DOTNET/SOLID/ISP/obj/Debug/net10.0/ISP.AssemblyInfo.cs
+/home/tamim/Desktop/DOTNET/SOLID/ISP/obj/Debug/net10.0/ISP.csproj.CoreCompileInputs.cache
+/home/tamim/Desktop/DOTNET/SOLID/ISP/obj/Debug/net10.0/ISP.sourcelink.json
+/home/tamim/Desktop/DOTNET/SOLID/ISP/obj/Debug/net10.0/ISP.dll
+/home/tamim/Desktop/DOTNET/SOLID/ISP/obj/Debug/net10.0/refint/ISP.dll
+/home/tamim/Desktop/DOTNET/SOLID/ISP/obj/Debug/net10.0/ISP.pdb
+/home/tamim/Desktop/DOTNET/SOLID/ISP/obj/Debug/net10.0/ISP.genruntimeconfig.cache
+/home/tamim/Desktop/DOTNET/SOLID/ISP/obj/Debug/net10.0/ref/ISP.dll

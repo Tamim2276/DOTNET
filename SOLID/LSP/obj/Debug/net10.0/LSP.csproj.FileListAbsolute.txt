@@ -1,0 +1,15 @@
+/home/tamim/Desktop/DOTNET/SOLID/LSP/bin/Debug/net10.0/LSP
+/home/tamim/Desktop/DOTNET/SOLID/LSP/bin/Debug/net10.0/LSP.deps.json
+/home/tamim/Desktop/DOTNET/SOLID/LSP/bin/Debug/net10.0/LSP.runtimeconfig.json
+/home/tamim/Desktop/DOTNET/SOLID/LSP/bin/Debug/net10.0/LSP.dll
+/home/tamim/Desktop/DOTNET/SOLID/LSP/bin/Debug/net10.0/LSP.pdb
+/home/tamim/Desktop/DOTNET/SOLID/LSP/obj/Debug/net10.0/LSP.GeneratedMSBuildEditorConfig.editorconfig
+/home/tamim/Desktop/DOTNET/SOLID/LSP/obj/Debug/net10.0/LSP.AssemblyInfoInputs.cache
+/home/tamim/Desktop/DOTNET/SOLID/LSP/obj/Debug/net10.0/LSP.AssemblyInfo.cs
+/home/tamim/Desktop/DOTNET/SOLID/LSP/obj/Debug/net10.0/LSP.csproj.CoreCompileInputs.cache
+/home/tamim/Desktop/DOTNET/SOLID/LSP/obj/Debug/net10.0/LSP.sourcelink.json
+/home/tamim/Desktop/DOTNET/SOLID/LSP/obj/Debug/net10.0/LSP.dll
+/home/tamim/Desktop/DOTNET/SOLID/LSP/obj/Debug/net10.0/refint/LSP.dll
+/home/tamim/Desktop/DOTNET/SOLID/LSP/obj/Debug/net10.0/LSP.pdb
+/home/tamim/Desktop/DOTNET/SOLID/LSP/obj/Debug/net10.0/LSP.genruntimeconfig.cache
+/home/tamim/Desktop/DOTNET/SOLID/LSP/obj/Debug/net10.0/ref/LSP.dll

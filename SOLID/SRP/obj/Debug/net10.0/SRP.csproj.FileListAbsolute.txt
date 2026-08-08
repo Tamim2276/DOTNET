@@ -1,0 +1,15 @@
+/home/tamim/Desktop/DOTNET/SOLID/SRP/bin/Debug/net10.0/SRP
+/home/tamim/Desktop/DOTNET/SOLID/SRP/bin/Debug/net10.0/SRP.deps.json
+/home/tamim/Desktop/DOTNET/SOLID/SRP/bin/Debug/net10.0/SRP.runtimeconfig.json
+/home/tamim/Desktop/DOTNET/SOLID/SRP/bin/Debug/net10.0/SRP.dll
+/home/tamim/Desktop/DOTNET/SOLID/SRP/bin/Debug/net10.0/SRP.pdb
+/home/tamim/Desktop/DOTNET/SOLID/SRP/obj/Debug/net10.0/SRP.GeneratedMSBuildEditorConfig.editorconfig
+/home/tamim/Desktop/DOTNET/SOLID/SRP/obj/Debug/net10.0/SRP.AssemblyInfoInputs.cache
+/home/tamim/Desktop/DOTNET/SOLID/SRP/obj/Debug/net10.0/SRP.AssemblyInfo.cs
+/home/tamim/Desktop/DOTNET/SOLID/SRP/obj/Debug/net10.0/SRP.csproj.CoreCompileInputs.cache
+/home/tamim/Desktop/DOTNET/SOLID/SRP/obj/Debug/net10.0/SRP.sourcelink.json
+/home/tamim/Desktop/DOTNET/SOLID/SRP/obj/Debug/net10.0/SRP.dll
+/home/tamim/Desktop/DOTNET/SOLID/SRP/obj/Debug/net10.0/refint/SRP.dll
+/home/tamim/Desktop/DOTNET/SOLID/SRP/obj/Debug/net10.0/SRP.pdb
+/home/tamim/Desktop/DOTNET/SOLID/SRP/obj/Debug/net10.0/SRP.genruntimeconfig.cache
+/home/tamim/Desktop/DOTNET/SOLID/SRP/obj/Debug/net10.0/ref/SRP.dll
